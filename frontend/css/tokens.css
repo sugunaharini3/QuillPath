@@ -1,0 +1,127 @@
+/* QuillPath Design System Tokens — Tactile Academic Warmth (Ivory · Forest Teal · Marigold Amber) */
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --r-xs: 6px;
+  --r-sm: 11px;
+  --r-md: 15px;
+  --r-lg: 20px;
+  --r-xl: 26px;
+  --r-pill: 999px;
+
+  --sidebar-w: 256px;
+  --topbar-h: 66px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 150ms var(--ease);
+  --t-med: 260ms var(--ease);
+  --t-slow: 420ms var(--ease);
+}
+
+:root[data-theme="light"] {
+  --bg: #F6F2EA;
+  --bg-subtle: #EDE7DC;
+  --surface: #FFFFFF;
+  --surface-elevated: #FFFDF9;
+  --surface-tint: #EEF7F5;
+  --surface-warm: #FDF4E6;
+  --surface-sky: #EDF5F9;
+  --border: #E2DACB;
+  --border-strong: #C9BFA9;
+
+  --text: #16221E;
+  --text-soft: #465751;
+  --text-muted: #71817B;
+
+  /* Primary: Deep Forest Teal */
+  --primary: #0E6E60;
+  --primary-hover: #0B5B4F;
+  --primary-depth: #08453C;
+  --primary-soft: #E0F2EE;
+  --primary-ink: #094D43;
+
+  /* Secondary: Warm Marigold Amber (streaks, XP, hints) */
+  --amber: #D97E24;
+  --amber-hover: #C26B16;
+  --amber-depth: #9A520E;
+  --amber-soft: #FDEFD8;
+  --amber-ink: #86480D;
+
+  /* Semantic & Subject Accents (earthy, harmonious, zero neon!) */
+  --success: #1B8057;
+  --success-soft: #E0F5EB;
+  --info: #256888;
+  --info-soft: #E1F1F7;
+  --sage: #3D7357;
+  --sage-soft: #E6F2EB;
+  --clay: #A96543;
+  --clay-soft: #F8ECE5;
+  --danger: #B85646;
+  --danger-soft: #FBE9E6;
+
+  --shadow-xs: 0 1px 3px rgba(22, 34, 30, 0.05);
+  --shadow-sm: 0 4px 12px rgba(22, 34, 30, 0.06), 0 1px 2px rgba(22, 34, 30, 0.04);
+  --shadow-md: 0 12px 28px rgba(22, 34, 30, 0.08), 0 2px 6px rgba(22, 34, 30, 0.04);
+  --shadow-lg: 0 24px 54px rgba(22, 34, 30, 0.14);
+
+  --bg-glow:
+    radial-gradient(900px 420px at 90% -6%, rgba(14, 110, 96, 0.075), transparent 60%),
+    radial-gradient(700px 360px at 8% 0%, rgba(217, 126, 36, 0.07), transparent 58%);
+
+  --mascot-blend: multiply;
+  --mascot-bg: transparent;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0F1513;
+  --bg-subtle: #161F1C;
+  --surface: #1A2421;
+  --surface-elevated: #212D29;
+  --surface-tint: #152823;
+  --surface-warm: #2A2116;
+  --surface-sky: #16252D;
+  --border: #2A3833;
+  --border-strong: #3C4F48;
+
+  --text: #EDF3F0;
+  --text-soft: #B5C5BF;
+  --text-muted: #80938B;
+
+  --primary: #34BA9F;
+  --primary-hover: #47CEB3;
+  --primary-depth: #1F7D6A;
+  --primary-soft: rgba(52, 186, 159, 0.15);
+  --primary-ink: #84E6D2;
+
+  --amber: #EEAC54;
+  --amber-hover: #F5BE72;
+  --amber-depth: #AC7023;
+  --amber-soft: rgba(238, 172, 84, 0.16);
+  --amber-ink: #F9D296;
+
+  --success: #46C28E;
+  --success-soft: rgba(70, 194, 142, 0.16);
+  --info: #5CB1D6;
+  --info-soft: rgba(92, 177, 214, 0.16);
+  --sage: #73BA91;
+  --sage-soft: rgba(115, 186, 145, 0.16);
+  --clay: #D89472;
+  --clay-soft: rgba(216, 148, 114, 0.16);
+  --danger: #DF8170;
+  --danger-soft: rgba(223, 129, 112, 0.16);
+
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 5px 16px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 14px 34px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 28px 60px rgba(0, 0, 0, 0.55);
+
+  --bg-glow:
+    radial-gradient(900px 420px at 90% -6%, rgba(52, 186, 159, 0.09), transparent 60%),
+    radial-gradient(700px 360px at 8% 0%, rgba(238, 172, 84, 0.07), transparent 58%);
+
+  --mascot-blend: normal;
+  --mascot-bg: #FAF8F4;
+}
